@@ -136,6 +136,19 @@ Weiter unten: die Experimente **1 bis 6**, **🚧 Wo die Annahmen enden** und de
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/kirkman-rundenplan-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Personen sollen in **Runden** zu Dreiergruppen zusammenkommen, sodass sich **jedes Paar genau einmal** trifft. Wer eine Gruppe nach der anderen bildet, kann in eine Sackgasse geraten; gibt es den Plan, muss man dann frühere Gruppen auflösen oder neu beginnen. Für passende Personenzahlen ist bewiesen, dass es den Plan gibt. Das sagt nicht, dass ein bestimmtes Suchverfahren ihn mit begrenztem Aufwand findet.
+
+Eine **Drehvorgabe** verlangt zusätzlich ein Muster auf Kreisen: Eine Runde wird immer weitergedreht. Bei drei Kreisen kommen feste Runden hinzu, jede aus den Drehungen einer einzigen Gruppe. Dann ist viel weniger zu suchen. Eine unpassende Anordnung der Kreise kann aber **gar keinen Plan** enthalten, obwohl eine andere für dieselbe Personenzahl einen enthält. „Nicht gefunden“ gilt nur für das benutzte Verfahren und seinen begrenzten Aufwand.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/kirkman-rundenplan-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 
 with st.expander("So funktioniert ein Drehplan", expanded=True):
     st.markdown(
@@ -511,6 +524,25 @@ st.markdown(
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/kirkman-rundenplan-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben ist eine Zahl $v$ von Personen. Gesucht sind Runden aus Dreiergruppen, jede mit jeder Person genau einmal, sodass jedes Paar genau einmal zusammenkommt; bei „höchstens einmal“ darf nur kein Paar zweimal vorkommen. Bei den Mischproben werden die Personen zu Pools und die Gruppen zu Proben. Achtung: $d$ steht in der Formel $v = 3^d$ für die Dimension, bei den Pools für die Zahl der positiven Proben.
+
+| Symbol | Bedeutung |
+|---|---|
+| $v$ | Zahl der Personen (bei den Mischproben: der Pools) |
+| $b$ | Zahl der Blöcke, also aller Dreiergruppen (bei den Mischproben: der Proben) |
+| $r,\ w$ | Zahl der Runden bei „genau einmal“ bzw. gesuchte Zahl der Runden bei „höchstens einmal“ |
+| $m$ | Zahl der Punkte je Kreis |
+| $x_k$ | Punkt an Stelle $x$ auf dem Kreis $k$ (a, b oder c); Drehen erhöht $x$ um eins, modulo $m$ |
+| $l$ | Zahl der benutzten Runden bei den Mischproben, also der Proben je Pool |
+| $d$ | Dimension in $v = 3^d$; bei den Mischproben die Zahl der positiven Proben |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/kirkman-rundenplan-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Kirkman-Tripelsystem** KTS($v$): eine Menge von Dreiergruppen (Blöcken) über $v$ Personen, die in Runden (**Parallelklassen**, jede enthält jede
