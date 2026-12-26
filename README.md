@@ -9,13 +9,13 @@ vorkommt.
 
 ## Worum es geht
 
-**Kirkmans Schulmädchenproblem** von 1850: 15 Personen gehen sieben Tage lang in Dreiergruppen spazieren, und je zwei sollen genau einmal in
-derselben Gruppe sein. Ein solcher Plan für v Personen heißt **Kirkman-Tripelsystem**. Es gibt ihn genau dann, wenn v ≡ 3 (mod 6) ist; vollständig
-bewiesen und 1971 von Ray-Chaudhuri und Wilson veröffentlicht (Originale nicht gelesen). Die Existenz ist also für jede solche Größe geklärt. Die
-Frage der Demo: **Wie viel muss man vorgeben, um den Plan zu finden?**
+**Kirkmans Schulmädchenproblem** von 1850 ([Biografie im MacTutor-Archiv](https://mathshistory.st-andrews.ac.uk/Biographies/Kirkman/)): 15 Personen gehen sieben Tage lang in Dreiergruppen spazieren, und je zwei sollen genau einmal in
+derselben Gruppe sein. Ein solcher Plan für v Personen heißt **Kirkman-Tripelsystem**. Es gibt ihn genau dann, wenn v ≡ 3 (mod 6) ist; bewiesen
+1971 von Ray-Chaudhuri und Wilson (so wiedergegeben bei [Rees und Stinson](https://cs.uwaterloo.ca/~dstinson/papers/J82.pdf)). Die Existenz ist also
+für jede solche Größe geklärt. Die Frage der Demo: **Wie viel muss man vorgeben, um den Plan zu finden?**
 
 Die Leiter der Reihe: Stufe 0 keine Vorgabe · 1 Symmetriebrechung (ohne Lösungsverlust) · 2 vorgegebene Automorphismengruppe
-(Kramer-Mesner-Methode; Differenzfamilien als Spezialfall; kann Lösungen verlieren) · 3 zusätzlich Multiplikator · 4 Formel oder Konstruktion
+(kann Lösungen verlieren) · 3 zusätzlich Multiplikator · 4 Formel oder Konstruktion
 (nur eine Familie). Die Leiter ordnet nach Vorgabe, nicht nach Erfolg. Hier kommen die Stufen 0, 1, 2 und 4 vor; Stufe 3 ist nicht gemessen.
 
 ## Experimente in der App
@@ -111,8 +111,8 @@ höchstens 100 000 Schritte):
 | 21 | 8 (10) | 5 von 5 | 29 |
 | 21 | 9 (10) | 5 von 5 | 21 959 |
 
-Für 18 Personen gibt es laut Literatur 8 Runden (Nearly Kirkman; es gibt sie für v ≡ 0 mod 6 außer 6 und 12; Originalarbeiten nicht gelesen);
-hier ist keiner gebaut.
+Für 18 Personen gibt es laut Literatur 8 Runden: Ein Nearly-Kirkman-Tripelsystem (v/2 − 1 Runden, kein Paar doppelt) existiert für jedes durch
+6 teilbare v ab 18 ([Rees und Stinson 1987](https://cs.uwaterloo.ca/~dstinson/papers/J69.pdf)); hier ist keines gebaut.
 
 **Mit Drehsymmetrie** (feste Reihenfolge: ein Lauf mit 400 000 Knoten; Neustarts: 10 Läufe mit höchstens 20 Anläufen zu 20 000 Knoten, zusammen
 dasselbe Budget; Zahlen = Knoten bis zum Plan)
@@ -197,7 +197,7 @@ Die Autoren schlagen Kirkman-Matrizen vor und zeigen, dass sie bei bis zu zwei p
 zugesetzter RNA (Oligomere) nutzen laut Text für die Matrizen 16 × 40 und 24 × 60 Matrizen aus Simulated Annealing, **nicht** aus
 Kirkman-Systemen; nur 30 × 120 heißt dort Kirkman-Matrix. Nach der eigenen Bedingung des Papiers (Zeilenzahl 6t + 3) kann es mit 30 Zeilen kein
 solches System sein. Das Papier schreibt auch, ganze oder teilweise Kirkman-Matrizen ließen sich mit gierigen Suchverfahren für das
-Social-Golfer-Problem bauen; ob die 30 × 120 so entstand, wurde in den gelesenen Stellen nicht gefunden (nicht jede Seite gelesen). Seine
+Social-Golfer-Problem bauen; wie die 30 × 120 erzeugt wurde, habe ich im Papier nicht gefunden (Volltext danach durchsucht). Seine
 Prävalenzzahlen beruhen auf Simulationen mit eigenem Rauschmodell und lassen sich mit dem binären COMP hier nicht nachvollziehen; sie sind nicht
 übernommen.
 

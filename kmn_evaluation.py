@@ -109,7 +109,7 @@ def verdict_atmost(answer: str, v: int, w: int, source: str, nodes, steps) -> tu
         return "warning", f"**Gibt es nicht:** {w} Runden für {v} Personen (vollständig durchsucht, {why})."
     text = f"**In diesem Lauf nicht gefunden** ({source}, {num(steps)} Schritte): offen für diese Seite."
     if (v, w) == (18, 8):
-        text += " Laut Literatur gibt es 8 Runden (Nearly Kirkman; Originalarbeiten nicht gelesen); hier ist keiner gebaut."
+        text += " Laut Literatur gibt es 8 Runden (Nearly Kirkman; Rees und Stinson 1987); hier ist keiner gebaut."
     return "info", text
 
 

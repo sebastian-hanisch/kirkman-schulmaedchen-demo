@@ -160,7 +160,7 @@ with st.expander("So funktioniert ein Drehplan", expanded=True):
    jeder festen Runde) jede Differenzenklasse genau einmal, trifft sich jedes Paar genau einmal.
 
 **Leiter der Vorgaben:** Stufe 0 keine Vorgabe · 1 Symmetriebrechung (ohne Lösungsverlust) · 2 vorgegebene Automorphismengruppe
-(Kramer-Mesner-Methode; Differenzfamilien als Spezialfall; kann Lösungen verlieren) · 3 zusätzlich Multiplikator · 4 Formel oder Konstruktion
+(kann Lösungen verlieren) · 3 zusätzlich Multiplikator · 4 Formel oder Konstruktion
 (nur eine Familie). Die Drehsymmetrie ist Stufe 2. Hier kommen die Stufen 0, 1, 2 und 4 vor; Stufe 3 ist hier nicht gemessen. Die Leiter ordnet
 nach **Vorgabe, nicht nach Erfolg**.
         """
@@ -499,7 +499,7 @@ PCR-Tests vor und zeigt, dass sie bei bis zu zwei positiven Proben exakt auswert
 eigenem Rauschmodell. Die Laborversuche mit künstlich zugesetzter RNA nutzen laut Text für die Matrizen 16 × 40 und 24 × 60 Matrizen aus
 Simulated Annealing, nicht aus Kirkman-Systemen; nur die Matrix 30 × 120 heißt dort Kirkman-Matrix. Nach der eigenen Bedingung des Papiers
 (Zeilenzahl 6t + 3) kann es mit 30 Zeilen kein solches System sein. Das Papier schreibt auch, ganze oder teilweise Kirkman-Matrizen ließen sich mit
-gierigen Suchverfahren für das Social-Golfer-Problem bauen; ob die 30 × 120 so entstand, wurde in den gelesenen Stellen nicht gefunden.
+gierigen Suchverfahren für das Social-Golfer-Problem bauen; wie die 30 × 120 erzeugt wurde, habe ich im Papier nicht gefunden.
 """
 )
 
@@ -550,8 +550,8 @@ Person genau einmal) zerfällt, sodass jedes Paar in genau einem Block liegt. Da
 
 $$b = \frac{v(v-1)}{6} \text{ Blöcke in } r = \frac{v-1}{2} \text{ Runden.}$$
 
-Ganze Zahlen $r$ und $v/3$ verlangen $v \equiv 3 \pmod 6$. **Satz** (vollständig bewiesen, veröffentlicht 1971 von Ray-Chaudhuri und Wilson; Originale
-nicht gelesen): Dann gibt es ein KTS($v$).
+Ganze Zahlen $r$ und $v/3$ verlangen $v \equiv 3 \pmod 6$. **Satz** (bewiesen 1971 von Ray-Chaudhuri und Wilson; so wiedergegeben bei Rees und
+Stinson): Dann gibt es ein KTS($v$).
 
 **Höchstens einmal:** Gesucht sind $w$ Runden ohne doppeltes Paar. Jede Person trifft je Runde zwei neue, also
 
@@ -579,7 +579,11 @@ $$\frac{b}{\binom{b}{d}} \left[ \binom{b-1}{d} - 3\binom{b-l}{d} + 3\binom{b-2l+
 wobei $\binom{n}{d} = 0$ für $n < 0$ (Ein- und Ausschluss über die drei Pools einer negativen Probe; die je $l-1$ anderen Proben dieser Pools sind
 verschieden). Für $d \le 2$ treffen zwei andere Proben höchstens zwei der drei Pools: COMP ist exakt.
 
-**Literatur.** T. P. Kirkman, Schulmädchenproblem (1850; Original nicht gelesen). D. K. Ray-Chaudhuri, R. M. Wilson (1971; Original nicht gelesen).
+**Literatur.** Zu Kirkmans Problem von 1850: [Biografie im MacTutor-Archiv](https://mathshistory.st-andrews.ac.uk/Biographies/Kirkman/).
+R. Rees, D. R. Stinson, [Kirkman triple systems with maximum subsystems](https://cs.uwaterloo.ca/~dstinson/papers/J82.pdf), Ars Combinatoria 25
+(1988), 125–132 (Einleitung mit dem Satz von Ray-Chaudhuri und Wilson); dieselben,
+[On resolvable group-divisible designs with block size 3](https://cs.uwaterloo.ca/~dstinson/papers/J69.pdf), Ars Combinatoria 23 (1987), 107–120
+(Einleitung: Nearly-Kirkman-Tripelsysteme).
 S. Ghosh u. a., A Compressed Sensing Approach to Pooled RT-PCR Testing for COVID-19 Detection, arXiv:2005.07895.
         """
     )
